@@ -1,0 +1,1211 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Project-Id-Version: Conj Lite\n"
+"POT-Creation-Date: 2019-08-21 10:14+0400\n"
+"PO-Revision-Date: 2018-05-14 10:20+0400\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.2.3\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-Flags-xgettext: --add-comments=translators:\n"
+"X-Poedit-WPHeader: style.css\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: __;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;"
+"esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;"
+"_nx_noop:3c,1,2;__ngettext_noop:1,2\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+
+#: 404.php:17
+msgid "Oops! That page can&rsquo;t be found."
+msgstr ""
+
+#: 404.php:20
+msgid ""
+"It looks like nothing was found at this location. Maybe try one of the links "
+"below or a search?"
+msgstr ""
+
+#: 404.php:21
+msgid "Search"
+msgstr ""
+
+#. translators: 1: Div tag open 2: Aria-label quotation close.
+#: 404.php:36
+#, php-format
+msgid "%1$sPromoted Products%2$s"
+msgstr ""
+
+#. translators: 1: Nav tag open 2: Aria-label quotation close.
+#: 404.php:41
+#, php-format
+msgid "%1$sProduct Categories%2$s"
+msgstr ""
+
+#. translators: 1: Div tag open 2: Aria-label quotation close.
+#: 404.php:50
+#, php-format
+msgid "%1$sCategories%2$s"
+msgstr ""
+
+#. translators: 1: Head tag open 2: Head tag close.
+#: 404.php:53
+#, php-format
+msgid "%1$sMost Used Categories%2$s"
+msgstr ""
+
+#. translators: 1: Div tag open 2: Aria-label quotation close.
+#. translators: 1: Head tag open 2: Head tag close.
+#: 404.php:70 404.php:72
+#, php-format
+msgid "%1$sBest-Selling Products%2$s"
+msgstr ""
+
+#. translators: %1$s: smiley
+#: 404.php:82
+#, php-format
+msgid "Try looking in the monthly archives. %1$s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: archive.php:38 index.php:41 search.php:38
+#, php-format
+msgctxt "posts pagination"
+msgid "%1$sPrevious page%2$s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: archive.php:40 index.php:43 search.php:40
+#, php-format
+msgctxt "posts pagination"
+msgid "%1$sNext page%2$s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: archive.php:42 index.php:45 search.php:42
+#, php-format
+msgctxt "posts pagination label"
+msgid "%1$sPage%2$s"
+msgstr ""
+
+#. translators: %s: post title
+#: comments.php:32
+#, php-format
+msgctxt "comments title"
+msgid "One Reply to &ldquo;%s&rdquo;"
+msgstr ""
+
+#: comments.php:37
+#, php-format
+msgctxt "comments title"
+msgid "%1$s Reply to &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s Replies to &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: comments.php:66
+msgid "Comments are closed."
+msgstr ""
+
+#. translators: 1: Required PHP version number, 2: Running PHP version number, 3: Anchor open tag, 4: Anchor close tag.
+#: includes/back-compat.php:52
+#, php-format
+msgctxt "admin notice"
+msgid ""
+"CONJ Lite theme requires at least PHP version %1$s. You are running version "
+"%2$s. Please %3$supgrade%4$s and try again."
+msgstr ""
+
+#. translators: 1: Required PHP version number, 2: Running PHP version number, 3: Anchor open tag, 4: Anchor close tag.
+#: includes/back-compat.php:73
+#, php-format
+msgctxt "admin notice"
+msgid ""
+"CONJ Lite theme requires at least WordPress version %1$s. You are running "
+"version %2$s. Please %3$supgrade%4$s and try again."
+msgstr ""
+
+#: includes/class-conj-lite.php:138
+msgid "Primary Menu"
+msgstr ""
+
+#: includes/class-conj-lite.php:139
+msgid "Push Menu"
+msgstr ""
+
+#: includes/class-conj-lite.php:199
+msgctxt "editor font size"
+msgid "Small"
+msgstr ""
+
+#: includes/class-conj-lite.php:200
+msgctxt "editor font size"
+msgid "S"
+msgstr ""
+
+#: includes/class-conj-lite.php:205
+msgctxt "editor font size"
+msgid "Regular"
+msgstr ""
+
+#: includes/class-conj-lite.php:206
+msgctxt "editor font size"
+msgid "M"
+msgstr ""
+
+#: includes/class-conj-lite.php:211
+msgctxt "editor font size"
+msgid "Large"
+msgstr ""
+
+#: includes/class-conj-lite.php:212
+msgctxt "editor font size"
+msgid "L"
+msgstr ""
+
+#: includes/class-conj-lite.php:217
+msgctxt "editor font size"
+msgid "Larger"
+msgstr ""
+
+#: includes/class-conj-lite.php:218
+msgctxt "editor font size"
+msgid "XL"
+msgstr ""
+
+#: includes/class-conj-lite.php:227
+msgctxt "editor color"
+msgid "Black"
+msgstr ""
+
+#: includes/class-conj-lite.php:232
+msgctxt "editor color"
+msgid "Mako"
+msgstr ""
+
+#: includes/class-conj-lite.php:237
+msgctxt "editor color"
+msgid "Storm Gray"
+msgstr ""
+
+#: includes/class-conj-lite.php:242
+msgctxt "editor color"
+msgid "Manatee"
+msgstr ""
+
+#: includes/class-conj-lite.php:247
+msgctxt "editor color"
+msgid "Cadet Blue"
+msgstr ""
+
+#: includes/class-conj-lite.php:252
+msgctxt "editor color"
+msgid "Martinique"
+msgstr ""
+
+#: includes/class-conj-lite.php:257
+msgctxt "editor color"
+msgid "Victoria"
+msgstr ""
+
+#: includes/class-conj-lite.php:262
+msgctxt "editor color"
+msgid "Cornflower Blue"
+msgstr ""
+
+#: includes/class-conj-lite.php:267
+msgctxt "editor color"
+msgid "White Lilac"
+msgstr ""
+
+#: includes/class-conj-lite.php:272
+msgctxt "editor color"
+msgid "White"
+msgstr ""
+
+#: includes/class-conj-lite.php:319
+msgctxt "sidebar name"
+msgid "Sidebar"
+msgstr ""
+
+#: includes/class-conj-lite.php:320
+msgctxt "sidebar description"
+msgid "Widgets in this area will be shown in header navigation area."
+msgstr ""
+
+#. translators: 1: Decimal number.
+#: includes/class-conj-lite.php:333
+#, php-format
+msgctxt "sidebar name"
+msgid "Footer Column %1$d"
+msgstr ""
+
+#. translators: 1: Decimal number.
+#: includes/class-conj-lite.php:335
+#, php-format
+msgctxt "sidebar description"
+msgid "Widgets added here will appear in column %1$d of the footer."
+msgstr ""
+
+#. translators: 1: Decimal number, 2: Decimal number.
+#: includes/class-conj-lite.php:338
+#, php-format
+msgctxt "sidebar name"
+msgid "Footer Row %1$d - Column %2$d"
+msgstr ""
+
+#. translators: 1: Decimal number.
+#: includes/class-conj-lite.php:340
+#, php-format
+msgctxt "sidebar description"
+msgid "Widgets added here will appear in column %1$d of footer row %2$d."
+msgstr ""
+
+#: includes/class-conj-lite.php:424
+msgctxt "rubik and montserrat font: on or off"
+msgid "google-fonts-on"
+msgstr ""
+
+#. translators: %s: post author
+#: includes/conj-lite-functions.php:249
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag, 3: Post date.
+#: includes/conj-lite-functions.php:289
+#, php-format
+msgid "%1$sPosted on%2$s %3$s"
+msgstr ""
+
+#. translators: %: Number of comments
+#: includes/conj-lite-functions.php:312
+msgctxt "link to the comments"
+msgid "Leave a comment"
+msgstr ""
+
+#: includes/conj-lite-functions.php:312
+msgctxt "link to the comments"
+msgid "One Comment"
+msgstr ""
+
+#: includes/conj-lite-functions.php:312
+msgctxt "link to the comments"
+msgid "% Comments"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: includes/conj-lite-functions.php:347 includes/conj-lite-functions.php:354
+#, php-format
+msgctxt "data title"
+msgid "%1$sin%2$s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: includes/conj-lite-functions.php:349
+#, php-format
+msgctxt "cats links"
+msgid "%1$sCategories%2$s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: includes/conj-lite-functions.php:356
+#, php-format
+msgctxt "tags links"
+msgid "%1$sTags%2$s"
+msgstr ""
+
+#. translators: 1: Open anchor tag, 2: Close anchor tag.
+#: includes/conj-lite-template-functions.php:40
+#, php-format
+msgctxt "screen reader text"
+msgid "%1$sSkip to navigation%2$s"
+msgstr ""
+
+#. translators: 1: Open anchor tag, 2: Close anchor tag.
+#: includes/conj-lite-template-functions.php:42
+#, php-format
+msgctxt "screen reader text"
+msgid "%1$sSkip to content%2$s"
+msgstr ""
+
+#. translators: 1: Open `push-menu` button tag, 2: Close `push-menu` close tag(s).
+#: includes/conj-lite-template-functions.php:75
+#, php-format
+msgid "%1$sMenu%2$s"
+msgstr ""
+
+#: includes/conj-lite-template-functions.php:163
+msgctxt "date in localized format"
+msgid "Y"
+msgstr ""
+
+#. translators: 1: WordPress.org URL.
+#: includes/conj-lite-template-functions.php:168
+#, php-format
+msgid "%1$sProudly powered by %2$s "
+msgstr ""
+
+#. translators: 1: Seperator, 2: Theme name, 3: Theme author.
+#: includes/conj-lite-template-functions.php:173
+#, php-format
+msgid "%1$s Theme: %2$s by %3$s"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer-control-more.php:35
+msgctxt "upsell content"
+msgid ""
+"CONJ aims to remove all barriers between you and 3rd party plugins by "
+"offering all the things that you need to run a successful webshop. Give us a "
+"try, and we promise you won&rsquo;t regret it."
+msgstr ""
+
+#. translators: %1$s: Open Br, small and em tags, Close em and small tags.
+#: includes/customizer/class-conj-lite-customizer-control-more.php:39
+#, php-format
+msgctxt "upsell content"
+msgid "Something missing?%1$sThere&rsquo;s a built-in feature for that!%2$s"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:45
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Header Customizer"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:49
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Modular Mega-Menu"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:53
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Gutenberg Blocks"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:57
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%1$s +%2$s Template Blocks"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:61
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Two-Steps Checkout"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:65
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Product Brands"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:69
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Store Vacation"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:73
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Attribute Swatches"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:77
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Product Quick View"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:81
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Distraction Free Checkout"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:85
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Product Archive Customizer"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:89
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s WPML Compatible"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:93
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s Google Analytics Integration"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer-control-more.php:97
+#, php-format
+msgctxt "CONJ PRO feature"
+msgid "%s &hellip;&hellip;and much more"
+msgstr ""
+
+#. translators: 1: Open anchor tag, 2: Emoji unicode, 3: Close anchor tag.
+#: includes/customizer/class-conj-lite-customizer-control-more.php:103
+#, php-format
+msgctxt "upsell content"
+msgid "%1$sGo Premium %2$s %3$s"
+msgstr ""
+
+#. translators: %s: Conj Lite
+#: includes/customizer/class-conj-lite-customizer-control-more.php:108
+#, php-format
+msgctxt "upsell content"
+msgid "Enjoying %s?"
+msgstr ""
+
+#. translators: 1: Emoji unicode, 2: Open anchor tag, 3: Close anchor tag, 4: Br tag.
+#: includes/customizer/class-conj-lite-customizer-control-more.php:112
+#, php-format
+msgctxt "upsell content"
+msgid ""
+"Why not leave us a %1$s review on %2$sWordPress.org%3$s?%4$sWe&rsquo;d "
+"really appreciate it!"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:58
+msgctxt "panel title"
+msgid "Colors"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:59
+msgctxt "panel description"
+msgid ""
+"This option allows you to choose a color, view color suggestions, refine "
+"with the color picker and apply background color changes."
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:69
+msgctxt "section title"
+msgid "Button"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:76
+msgctxt "section title"
+msgid "Layout"
+msgstr ""
+
+#. translators: %s: Emoji unicode
+#: includes/customizer/class-conj-lite-customizer.php:83
+#, php-format
+msgctxt "section title"
+msgid "More %s"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:98
+msgctxt "control label"
+msgid "Heading"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:112
+#: includes/customizer/class-conj-lite-customizer.php:155
+#: includes/customizer/class-conj-lite-customizer.php:169
+msgctxt "control label"
+msgid "Text"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:126
+#: includes/customizer/class-conj-lite-customizer.php:140
+msgctxt "control label"
+msgid "Link"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:141
+#: includes/customizer/class-conj-lite-customizer.php:170
+msgctxt "control description"
+msgid "Alternate"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:184
+#: includes/customizer/class-conj-lite-customizer.php:237
+msgctxt "control label"
+msgid "Background"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:202
+msgctxt "control label"
+msgid "Sidebar layout"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:207
+msgctxt "control choice"
+msgid "Left"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:208
+msgctxt "control choice"
+msgid "Right"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:223
+msgctxt "control label"
+msgid "Looking for more options?"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:232
+msgctxt "section title"
+msgid "General"
+msgstr ""
+
+#: includes/customizer/class-conj-lite-customizer.php:235
+msgctxt "control label"
+msgid "Site title"
+msgstr ""
+
+#. translators: %s: Emoji unicode.
+#: includes/nux/class-conj-lite-nux-admin.php:58
+#, php-format
+msgctxt "upsell notice heading"
+msgid "Smiles, shall we take it to the next level? %s"
+msgstr ""
+
+#: includes/nux/class-conj-lite-nux-admin.php:61
+msgctxt "upsell notice content"
+msgid ""
+"Thank you for choosing CONJ Lite for your online presence. We&rsquo;ve built "
+"a brand new, upgraded experience for curious and most valuable site owners "
+"like you ― it&rsquo;s just a few clicks away."
+msgstr ""
+
+#: includes/nux/class-conj-lite-nux-admin.php:64
+msgctxt "upsell notice content"
+msgid ""
+"We are intended to keep your shopping experience hassle-free, with offering "
+"risk-free 14 days refund to your purchase. Give us a try, and we promise you "
+"won&rsquo;t regret it."
+msgstr ""
+
+#. translators: 1: Open anchor tag, 2: Close anchor tag.
+#: includes/nux/class-conj-lite-nux-admin.php:68
+#, php-format
+msgid "%1$sOpen Customizer %2$s"
+msgstr ""
+
+#: includes/nux/class-conj-lite-nux-admin.php:69
+msgctxt "upsell notice content"
+msgid "OR"
+msgstr ""
+
+#. translators: 1: Open anchor tag, 2: Emoji unicode, 3: Close anchor tag.
+#: includes/nux/class-conj-lite-nux-admin.php:71
+#, php-format
+msgid "%1$sGo Premium %2$s %3$s"
+msgstr ""
+
+#. translators: 1: Open small tag, 2: Close small tag.
+#: includes/nux/ocdi/class-conj-lite-nux-ocdi.php:59
+#, php-format
+msgctxt "demo import notice"
+msgid ""
+"%1$sThe following plugins are used within the selected demo and you may want "
+"to install a few or all of them depending on which feature you may want to "
+"have on your site.%2$s"
+msgstr ""
+
+#. translators: 1: Open list and anchor tag, 2: Open small tag, 3: Close anchor and list tag.
+#: includes/nux/ocdi/class-conj-lite-nux-ocdi.php:62
+#, php-format
+msgctxt "demo import notice"
+msgid "%1$sWooCommerce%2$s(Required)%3$s"
+msgstr ""
+
+#. translators: 1: Open list and anchor tag, 2: Open small tag, 3: Close anchor and list tag.
+#: includes/nux/ocdi/class-conj-lite-nux-ocdi.php:64
+#, php-format
+msgctxt "demo import notice"
+msgid "%1$sJetpack by WordPress.com%2$s(Recommended)%3$s"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:330
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:332
+#, php-format
+msgid "Updating Plugin: %s"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#. translators: 1: plugin name(s).
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:336
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:342
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:348
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:354
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:360
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name(s).
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:366
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:371
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:376
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:381
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:386
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:827
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2533
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:387
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:388
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:390
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:392
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#. translators: 1: dashboard link.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:394
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:396
+msgid ""
+"There are one or more required or recommended plugins to install, update or "
+"activate."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:934
+msgid ""
+"The remote plugin package does not contain a folder with the desired slug "
+"and renaming did not work."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:934
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:937
+msgid ""
+"Please contact the plugin provider and ask them to package their plugin "
+"according to the WordPress guidelines."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:937
+msgid ""
+"The remote plugin package consists of more than one file, but the files are "
+"not packaged in a folder."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:1121
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr ""
+
+#. translators: %s: version number
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:1982
+#, php-format
+msgid "TGMPA v%s"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr ""
+
+#. translators: 1: install status, 2: update status
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2342
+#, php-format
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr ""
+
+#. translators: 1: number of plugins.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2388
+#, php-format
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2392
+#, php-format
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2396
+#, php-format
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of plugins.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2400
+#, php-format
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2603
+#, php-format
+msgid "Install %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2608
+#, php-format
+msgid "Update %2$s"
+msgstr ""
+
+#. translators: %2$s: plugin name in screen reader markup
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2614
+#, php-format
+msgid "Activate %2$s"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3498
+#, php-format
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: plugin name, 2: error message.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3501
+#, php-format
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3503
+#, php-format
+msgid "The installation of %1$s failed."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3507
+msgid ""
+"The installation and activation process is starting. This process may take a "
+"while on some hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3509
+#, php-format
+msgid "%1$s installed and activated successfully."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3509
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3509
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3512
+#, php-format
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3515
+msgid ""
+"The installation process is starting. This process may take a while on some "
+"hosts, so please be patient."
+msgstr ""
+
+#. translators: 1: plugin name.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3517
+#, php-format
+msgid "%1$s installed successfully."
+msgstr ""
+
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr ""
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: includes/nux/tgmpa/class-tgm-plugin-activation.php:3520
+#, php-format
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr ""
+
+#. translators: 1: Span open tag, 2: Span close tag.
+#: includes/woocommerce/class-conj-lite-woocommerce.php:340
+#, php-format
+msgid "%1$sPrice%2$s"
+msgstr ""
+
+#. translators: number of items in the mini cart.
+#: includes/woocommerce/conj-lite-woocommerce-template-functions.php:205
+#, php-format
+msgid "%d item"
+msgid_plural "%d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/woocommerce/conj-lite-woocommerce-template-functions.php:304
+msgid "Your order"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: page-templates/template-fluid.php:32 single.php:27
+#, php-format
+msgctxt "post navigation"
+msgid "%1$sPrevious%2$s"
+msgstr ""
+
+#. translators: 1: Open span tag, 2: Close span tag.
+#: page-templates/template-fluid.php:34 single.php:29
+#, php-format
+msgctxt "post navigation"
+msgid "%1$sNext%2$s"
+msgstr ""
+
+#. translators: %s: search query.
+#: search.php:21
+#, php-format
+msgid "Search Results for: %s"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-aside.php:28 template-parts/content-chat.php:31
+#, php-format
+msgid "Continue reading<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#. translators: %s: Open div tag.
+#: template-parts/content-aside.php:40 template-parts/content-audio.php:56
+#: template-parts/content-chat.php:43 template-parts/content-gallery.php:57
+#: template-parts/content-image.php:48 template-parts/content-link.php:52
+#: template-parts/content-page.php:24 template-parts/content-quote.php:56
+#: template-parts/content-status.php:41 template-parts/content-video.php:57
+#: template-parts/content.php:43
+#, php-format
+msgctxt "page links"
+msgid "%sPages:"
+msgstr ""
+
+#. translators: %s: Name of current post. Only visible to screen readers
+#: template-parts/content-audio.php:43 template-parts/content-gallery.php:44
+#: template-parts/content-image.php:36 template-parts/content-link.php:40
+#: template-parts/content-quote.php:43 template-parts/content-status.php:29
+#: template-parts/content-video.php:44 template-parts/content.php:31
+#, php-format
+msgid "Read more<span class=\"screen-reader-text\"> \"%s\"</span>"
+msgstr ""
+
+#: template-parts/content-none.php:13
+msgid "Nothing Found"
+msgstr ""
+
+#. translators: 1: link to WP admin new post page.
+#: template-parts/content-none.php:24
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: template-parts/content-none.php:37
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: template-parts/content-none.php:43
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#. Theme Name of the plugin/theme
+msgid "Conj Lite"
+msgstr ""
+
+#. Theme URI of the plugin/theme
+msgid "https://www.conj.ws/lite"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Meet CONJ – a super-fast, super-lightweight and super-stylish theme with "
+"impressive usability, both on the front and back end for creating a stylish "
+"WooCommerce webshop or stunning company website with its unique mobile-first "
+"and grid-based architecture which comes with built-in one click demo import "
+"to help you have your new website up and running in a matter of minutes. "
+"Intuitive, flexible and compatible with the new Gutenberg block-based "
+"content editor — Demo → https://www.conj.ws/lite"
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "MyPreview"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://www.conj.ws"
+msgstr ""
