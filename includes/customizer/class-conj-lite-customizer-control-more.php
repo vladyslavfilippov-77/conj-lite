@@ -19,10 +19,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 final class Conj_Lite_More_Control extends WP_Customize_Control {
 
 	/**
+	 * 
+	 * 
 	 * Renter the control
 	 *
 	 * @access  protected
-	 * @return 	void
+	 * @return 	void  
 	 */
 	protected function render_content() {
 
