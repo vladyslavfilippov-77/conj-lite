@@ -22,7 +22,7 @@ final class Conj_Lite_More_Control extends WP_Customize_Control {
 	 * 
 	 * 
 	 * Renter the control
-	 *
+	 *a   sa
 	 * @access  protected
 	 * @return 	void  
 	 */
