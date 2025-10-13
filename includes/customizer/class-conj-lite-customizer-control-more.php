@@ -29,8 +29,8 @@ final class Conj_Lite_More_Control extends WP_Customize_Control {
 	protected function render_content() {
 
 		?>
-		<label id="conj-lite-customizer-more-control">
 			<span class="customize-control-title">
+				<label id="conj-lite-customizer-more-control">
 				<?php echo esc_html( $this->label ); ?>
 			</span>
 			<p><?php
